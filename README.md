@@ -204,3 +204,5 @@ and compliance with applicable organizational and regulatory processes.
 ## License
 
 Licensed under the Apache License 2.0. See [LICENSE](LICENSE).
+
+<!-- Ruleset verification: PR-only merge policy -->
